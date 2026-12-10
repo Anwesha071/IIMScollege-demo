@@ -1,5 +1,5 @@
 # IIMScollege-demo
-This is my third Git Repository.
+This is my second Git Repository.
 <br>
 Author- Anwesha Karmacharya
 <br>
